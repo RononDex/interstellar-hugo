@@ -22,9 +22,9 @@
 					{{ range .Site.Menus.main }}
 					{{ if .HasChildren }}
 					<li class="nav-item dropdown">
-						<a class="nav-link" href="#" role="button" data-toggle="dropdown"
+						<a class="nav-link" href="#" role="button" data-bs-toggle="dropdown"
 							aria-haspopup="true" aria-expanded="false">
-							{{ .Name }} <i class="ti-angle-down ml-1"></i>
+							{{ .Name }} <i class="ti-angle-down ms-1" aria-hidden="true"></i>
 						</a>
 						<div class="dropdown-menu">
 							{{ range .Children }}
@@ -47,7 +47,7 @@
 					<button id="searchOpen" class="search-btn"><i class="ti-search"></i></button>
 					<div class="search-wrapper">
 						<form action="{{ `search`| relLangURL }}" class="h-100">
-							<input class="search-box pl-4" id="search-query" name="s"
+							<input class="search-box ps-4" id="search-query" name="s"
 								type="search" placeholder="Type and hit enter...">
 						</form>
 						<button id="searchClose" class="search-close"><i

@@ -9,7 +9,7 @@ body,
   background: rgba(10, 10, 10, 0.95) !important;
 }
 
-#zoomableImageDialog .modal-header {
+.zoomableImageDialog .modal-header {
   background: #000000;
 }
 
@@ -121,4 +121,3 @@ nav a:hover {
     margin-top: 15px;
     margin-bottom: 15px;
 }
-

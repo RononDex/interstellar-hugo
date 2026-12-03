@@ -40,11 +40,10 @@ class AstroImageViewer {
       "			</div>" +
       "		</div>" +
       "		<div" +
-      "			class='modal fade modal-fullscreen'" +
+      "			class='modal fade modal-fullscreen zoomableImageDialog'" +
       "			id='zoomableImageDialog{{number}}'" +
-      "			class='zoomableImageDialog'" +
       "			tabindex='-1'" +
-      "			aria-labelledby='zoomableImage'" +
+      "			aria-label='Full-resolution image viewer'" +
       "			aria-hidden='true'>" +
       "			<div class='modal-dialog'>" +
       "				<div class='modal-content'>" +
